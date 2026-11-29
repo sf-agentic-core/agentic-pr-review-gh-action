@@ -2,6 +2,25 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/compare/v1.1.0...v1.2.0) (2026-11-29)
+
+
+### Features
+
+* **invariants:** add shell syntax pre-flight and calibrate tribunal precision ([#18](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/issues/18)) ([d7e6fae](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/commit/d7e6fae955eeb0ca1ca2ef308f01ba23b44ba8b9))
+* **tribunal:** heterogeneous multi-provider seats (Gemini, OpenAI, DeepSeek, Anthropic) ([#20](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/issues/20)) ([42173b9](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/commit/42173b902ec4b758af7497eed57d410bcd405cb9))
+* **tribunal:** integrate 3-tier review ergonomics into synthetic tribunal ([#22](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/issues/22)) ([8e516ed](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/commit/8e516ed2ecacf002725208a36a7a019d081e97c8))
+
+
+### Bug Fixes
+
+* **prompts:** support robust JSON extraction and quote repair from model output ([e433bd9](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/commit/e433bd9fab2b8da087596aae137599f095bc753d))
+
+
+### Documentation
+
+* document the on-demand review trigger and its failure modes ([#23](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/issues/23)) ([655cc83](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/commit/655cc838242b31d62184b02eddf1c644138db510))
+
 ## [1.1.0](https://github.com/sf-agentic-core/agentic-pr-review-gh-action/compare/v1.0.0...v1.1.0) (2026-10-29)
 
 
