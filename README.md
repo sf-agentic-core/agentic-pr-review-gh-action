@@ -30,6 +30,8 @@ This action shifts trust from the individual code diff to the **validation harne
 
 ## 🚀 Usage
 
+### Automated on every pull request
+
 ```yaml
 name: Agentic PR Review
 on:
@@ -61,6 +63,17 @@ jobs:
           strict-invariants: true
           check-overlap: true
 ```
+
+### On demand, when a human asks for it
+
+Running on every push spends provider tokens on drafts and on work in progress.
+The supported alternative is an explicit `/review` comment or a manual dispatch
+from the Actions tab. It needs a pull request resolver and a specific
+`concurrency` block, both explained with their production failure modes in
+[docs/on-demand-trigger.md](docs/on-demand-trigger.md).
+
+Always pin the action to a full commit SHA or a release tag, never to a branch:
+the action runs with `GITHUB_TOKEN` and your provider API key in scope.
 
 ---
 
