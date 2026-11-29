@@ -90,7 +90,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           provider: 'anthropic'
           api-key: ${{ secrets.ANTHROPIC_API_KEY }}
-          model: 'claude-sonnet-4-5'
+          model: 'claude-sonnet-4-6'
           check-overlap: true
           max-corrections: 3
           auto-merge: false
